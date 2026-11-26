@@ -1,0 +1,1046 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fairuz Zumar — Product Engineer &amp; UI Developer</title>
+  <meta name="description" content="Portofolio Fairuz Zumar — Full-Stack &amp; UI Engineer. Menampilkan riwayat pendidikan, pengalaman kerja, keahlian teknis, dan studi kasus proyek." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Scroll Progress -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Main Canvas Shell -->
+  <div class="page-frame">
+    <!-- Navigation -->
+    <header class="navbar" id="navbar">
+      <div class="nav-inner">
+        <a href="#hero" class="brand" aria-label="Beranda Fairuz Zumar">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 7h14M5 12h9M5 17h14" />
+              <circle cx="18" cy="12" r="2" fill="currentColor" stroke="none" />
+            </svg>
+          </span>
+          <span class="brand-name">Fairuz Zumar</span>
+        </a>
+
+        <nav class="nav-links" id="navLinks" aria-label="Navigasi Utama">
+          <a href="#about" class="nav-link" data-i18n="nav_about">Tentang</a>
+          <a href="#skills" class="nav-link" data-i18n="nav_skills">Keahlian</a>
+          <a href="#history" class="nav-link" data-i18n="nav_history">Riwayat</a>
+          <a href="#projects" class="nav-link" data-i18n="nav_projects">Proyek</a>
+          <a href="#faq" class="nav-link" data-i18n="nav_faq">FAQ</a>
+        </nav>
+
+        <div class="nav-actions">
+          <button class="pill-toggle" id="langToggle" type="button" aria-label="Ganti Bahasa">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10" />
+              <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+            </svg>
+            <span id="langLabel">ID</span>
+          </button>
+          <a href="#contact" class="btn btn-dark btn-sm" data-i18n="nav_cta">
+            <span>Hubungi Saya</span>
+          </a>
+          <button class="hamburger" id="hamburger" type="button" aria-label="Buka Menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO BENTO SECTION -->
+      <section id="hero" class="hero-section">
+        <div class="container">
+          <div class="hero-bento">
+            <!-- Left Bento Card -->
+            <div class="bento-card hero-card-left reveal">
+              <div class="status-badge">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span data-i18n="hero_status">Terbuka untuk proyek &amp; peran penuh waktu</span>
+              </div>
+
+              <h1 class="hero-title" data-i18n="hero_title">
+                Product Engineer &amp; UI Developer
+              </h1>
+
+              <p class="hero-lead" data-i18n="hero_desc">
+                Merancang aplikasi web yang cepat, mudah digunakan, dan berkarakter—dari sistem desain hingga layanan backend siap produksi.
+              </p>
+
+              <div class="hero-actions">
+                <a href="#projects" class="btn btn-lime">
+                  <span data-i18n="hero_cta_work">Lihat Proyek</span>
+                  <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17L17 7M7 7h10v10" />
+                  </svg>
+                </a>
+                <button type="button" class="btn btn-outline" id="openCvBtn">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                    <polyline points="14 2 14 8 20 8" />
+                    <line x1="16" y1="13" x2="8" y2="13" />
+                    <line x1="16" y1="17" x2="8" y2="17" />
+                  </svg>
+                  <span data-i18n="hero_cta_cv">Ringkasan CV</span>
+                </button>
+              </div>
+
+              <div class="hero-meta-pills">
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="store-pill">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.11.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.78 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.67.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+                  <span>GitHub</span>
+                </a>
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="store-pill">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+                  <span>LinkedIn</span>
+                </a>
+                <a href="https://dribbble.com" target="_blank" rel="noopener noreferrer" class="store-pill">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10" />
+                    <path d="M19.13 5.09C15.22 9.14 10 10.44 2.25 10.94" />
+                    <path d="M21.75 12.84c-6.62-1.41-12.14 1-16.38 6.32" />
+                    <path d="M8.56 2.75c4.37 6 6 9.42 8 17.72" />
+                  </svg>
+                  <span>Dribbble</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Right Bento Card (Acid Lime Showcase with Interactive Device UI) -->
+            <div class="bento-card hero-card-right reveal delay-1">
+              <!-- Floating Metric Card -->
+              <div class="floating-metric-card">
+                <span class="metric-caption" data-i18n="hero_metric_label">Proyek Selesai</span>
+                <div class="metric-value">
+                  <strong class="counter-num" data-target="48">48</strong><span>+ Rilis</span>
+                </div>
+                <div class="metric-delta">
+                  <span class="delta-badge">+34% YoY</span>
+                  <span class="delta-sub">Produksi &amp; Klien</span>
+                </div>
+              </div>
+
+              <!-- Dark Sleek Interactive Interface Frame -->
+              <div class="device-frame" aria-label="Pratinjau Interaktif Profil">
+                <div class="device-notch"></div>
+                <div class="device-header">
+                  <div class="device-avatar">FZ</div>
+                  <div>
+                    <div class="device-name">Fairuz Zumar</div>
+                    <div class="device-role">Jakarta, ID &bull; 5+ Tahun</div>
+                  </div>
+                  <span class="device-bell" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12" /></svg>
+                  </span>
+                </div>
+
+                <div class="device-balance">
+                  <span class="balance-label">Fokus Utama</span>
+                  <div class="balance-figure" id="activeFocusLabel">Full-Stack &amp; UI</div>
+                </div>
+
+                <div class="device-toggles">
+                  <div class="device-row">
+                    <div class="row-icon icon-teal">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6" /><polyline points="8 6 2 12 8 18" /></svg>
+                    </div>
+                    <div class="row-text">
+                      <strong>Frontend &amp; Motion</strong>
+                      <span>React, TypeScript, CSS</span>
+                    </div>
+                    <button type="button" class="mini-switch active" data-focus="Frontend &amp; Motion" aria-pressed="true" aria-label="Toggle Frontend"></button>
+                  </div>
+
+                  <div class="device-row">
+                    <div class="row-icon icon-purple">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="8" rx="2" /><rect x="2" y="13" width="20" height="8" rx="2" /><line x1="6" y1="7" x2="6.01" y2="7" /><line x1="6" y1="17" x2="6.01" y2="17" /></svg>
+                    </div>
+                    <div class="row-text">
+                      <strong>Backend &amp; Cloud</strong>
+                      <span>Node.js, Python, Postgres</span>
+                    </div>
+                    <button type="button" class="mini-switch active" data-focus="Backend &amp; Cloud" aria-pressed="true" aria-label="Toggle Backend"></button>
+                  </div>
+
+                  <div class="device-row">
+                    <div class="row-icon icon-amber">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z" /><path d="M2 17l10 5 10-5" /><path d="M2 12l10 5 10-5" /></svg>
+                    </div>
+                    <div class="row-text">
+                      <strong>Design System</strong>
+                      <span>Figma, Aksesibilitas</span>
+                    </div>
+                    <button type="button" class="mini-switch" data-focus="Design System" aria-pressed="false" aria-label="Toggle Design System"></button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="hero-corner-note">
+                S1 TEKNIK INFORMATIKA<br />ITB &bull; CUM LAUDE
+              </div>
+            </div>
+
+            <!-- Rotating Circular Scroll Indicator (Center Seam) -->
+            <a href="#about" class="circular-scroll-btn" aria-label="Gulir ke bagian Tentang Saya">
+              <svg class="circular-text-svg" viewBox="0 0 100 100" aria-hidden="true">
+                <defs>
+                  <path id="circleTextPath" d="M 50, 50 m -36, 0 a 36,36 0 1,1 72,0 a 36,36 0 1,1 -72,0" />
+                </defs>
+                <text>
+                  <textPath href="#circleTextPath" startOffset="0%">
+                    EXPLORE WORK &bull; SCROLL DOWN &bull;
+                  </textPath>
+                </text>
+              </svg>
+              <span class="circular-center-arrow" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 5v14M19 12l-7 7-7-7" />
+                </svg>
+              </span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- CENTERED MISSION / ABOUT STATEMENT -->
+      <section id="about" class="section about-statement-section">
+        <div class="container">
+          <div class="centered-intro reveal">
+            <span class="pill-tag" data-i18n="about_tag">Tentang Saya</span>
+            <h2 class="display-statement" data-i18n="about_heading">
+              Membangun produk digital yang rapi secara teknis dan nyaman digunakan
+            </h2>
+            <p class="mono-subtitle" data-i18n="about_sub">
+              Lebih dari 5 tahun merancang aplikasi web, antarmuka interaktif, dan sistem produksi untuk tim startup hingga enterprise.
+            </p>
+          </div>
+
+          <!-- Two Editorial Split Rows (Matching Reference Layout) -->
+          <div class="editorial-splits">
+            <!-- Split 1: Visual Left, Copy Right -->
+            <div class="split-row reveal">
+              <div class="split-visual visual-stone">
+                <div class="stats-mosaic">
+                  <div class="mosaic-tile tile-dark">
+                    <span class="tile-label">Pengalaman</span>
+                    <strong class="tile-val"><span class="counter-num" data-target="5">5</span>+ Tahun</strong>
+                    <span class="tile-foot">Full-Stack &amp; UI</span>
+                  </div>
+                  <div class="mosaic-tile tile-lime">
+                    <span class="tile-label">Klien &amp; Mitra</span>
+                    <strong class="tile-val"><span class="counter-num" data-target="26">26</span>+</strong>
+                    <span class="tile-foot">Lokal &amp; Regional</span>
+                  </div>
+                  <div class="mosaic-tile tile-white">
+                    <span class="tile-label">Indeks Prestasi</span>
+                    <strong class="tile-val">3.84</strong>
+                    <span class="tile-foot">ITB &bull; Cum Laude</span>
+                  </div>
+                  <div class="mosaic-tile tile-blue">
+                    <span class="tile-label">Skor Performa</span>
+                    <strong class="tile-val">98/100</strong>
+                    <span class="tile-foot">Core Web Vitals</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="split-copy">
+                <span class="pill-tag" data-i18n="approach_tag">Pendekatan Kerja</span>
+                <h3 data-i18n="approach_title">Terstruktur &amp; Berorientasi Hasil</h3>
+                <p data-i18n="approach_desc">
+                  Setiap proyek dimulai dari pemahaman masalah bisnis dan alur pengguna. Saya menulis kode modular yang mudah dirawat, memperhatikan detail transisi antarmuka, dan menguji performa sebelum rilis ke produksi.
+                </p>
+                <ul class="clean-check-list">
+                  <li>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                    <span>Arsitektur TypeScript &amp; komponen reusable</span>
+                  </li>
+                  <li>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
+                    <span>Animasi UI halus 60fps tanpa mengorbankan aksesibilitas</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Split 2: Copy Left, Lime Visual Right -->
+            <div class="split-row split-reverse reveal">
+              <div class="split-copy">
+                <span class="pill-tag" data-i18n="workflow_tag">Kolaborasi &amp; Kecepatan</span>
+                <h3 data-i18n="workflow_title">Dari Prototipe ke Produk Nyata</h3>
+                <p data-i18n="workflow_desc">
+                  Terbiasa bekerja lintas disiplin bersama desainer produk, engineer backend, maupun pemangku kepentingan—memastikan ide di Figma terwujud presisi hingga ke integrasi API dan deployment cloud.
+                </p>
+                <div class="mini-kpi-strip">
+                  <div class="kpi-item">
+                    <strong>&lt; 150ms</strong>
+                    <span>Target Latensi API</span>
+                  </div>
+                  <div class="kpi-item">
+                    <strong>WCAG AA</strong>
+                    <span>Standar Aksesibilitas</span>
+                  </div>
+                  <div class="kpi-item">
+                    <strong>CI / CD</strong>
+                    <span>Rilis Terotomatisasi</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="split-visual visual-lime">
+                <div class="pipeline-card">
+                  <div class="pipeline-head">
+                    <span class="pipeline-dot"></span>
+                    <span>Alur Pengiriman Produk</span>
+                  </div>
+                  <div class="pipeline-steps">
+                    <div class="p-step done">
+                      <span class="p-num">01</span>
+                      <div>
+                        <strong>Riset &amp; Desain Sistem</strong>
+                        <span>Wireframe, token warna, &amp; spesifikasi API</span>
+                      </div>
+                      <span class="p-badge">Selesai</span>
+                    </div>
+                    <div class="p-step done">
+                      <span class="p-num">02</span>
+                      <div>
+                        <strong>Pengembangan Iteratif</strong>
+                        <span>Frontend interaktif + layanan backend</span>
+                      </div>
+                      <span class="p-badge">Selesai</span>
+                    </div>
+                    <div class="p-step active">
+                      <span class="p-num">03</span>
+                      <div>
+                        <strong>Uji Performa &amp; Rilis</strong>
+                        <span>Optimasi Lighthouse &amp; pemantauan</span>
+                      </div>
+                      <span class="p-badge badge-live">Aktif</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FEATURES / CORE CAPABILITIES 4-CARD BENTO ROW -->
+      <section id="skills" class="section">
+        <div class="container">
+          <div class="centered-intro reveal">
+            <span class="pill-tag" data-i18n="skills_tag">Keahlian Inti</span>
+            <h2 class="section-heading-lg" data-i18n="skills_title">
+              Kombinasi lengkap untuk membangun produk web modern
+            </h2>
+            <p class="mono-subtitle" data-i18n="skills_sub">
+              Dari antarmuka penuh warna dan responsif hingga integrasi data dan kecerdasan buatan.
+            </p>
+          </div>
+
+          <div class="capabilities-grid">
+            <!-- Card 1 -->
+            <article class="bento-card cap-card reveal" data-skill="frontend">
+              <div class="cap-icon-circle">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="3" />
+                  <path d="M3 9h18M9 21V9" />
+                </svg>
+              </div>
+              <h3>Frontend &amp; Motion UI</h3>
+              <p>Antarmuka cepat dan interaktif dengan React, Next.js, TypeScript, CSS modern, serta animasi yang halus.</p>
+              <div class="cap-footer">
+                <a href="#projects" class="btn-chip-lime">
+                  <span>Lihat Karya</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10" /></svg>
+                </a>
+              </div>
+            </article>
+
+            <!-- Card 2 (Highlighted Acid Lime like Reference!) -->
+            <article class="bento-card cap-card cap-featured reveal delay-1" data-skill="fullstack">
+              <div class="cap-icon-circle">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="16 18 22 12 16 6" />
+                  <polyline points="8 6 2 12 8 18" />
+                </svg>
+              </div>
+              <h3>Full-Stack Architecture</h3>
+              <p>Perancangan API REST/GraphQL, basis data PostgreSQL &amp; Redis, serta deployment container yang skalabel.</p>
+              <div class="cap-footer">
+                <a href="#history" class="btn-chip-dark">
+                  <span>Pengalaman</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10" /></svg>
+                </a>
+              </div>
+            </article>
+
+            <!-- Card 3 -->
+            <article class="bento-card cap-card reveal delay-2" data-skill="design">
+              <div class="cap-icon-circle">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 19l7-7 3 3-7 7-3-3z" />
+                  <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z" />
+                  <path d="M2 2l7.586 7.586" />
+                </svg>
+              </div>
+              <h3>UI/UX &amp; Design System</h3>
+              <p>Penyusunan token warna, komponen konsisten di Figma &amp; kode, serta pengalaman yang inklusif di semua layar.</p>
+              <div class="cap-footer">
+                <a href="#projects" class="btn-chip-lime">
+                  <span>Studi Kasus</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10" /></svg>
+                </a>
+              </div>
+            </article>
+
+            <!-- Card 4 -->
+            <article class="bento-card cap-card reveal delay-3" data-skill="ai">
+              <div class="cap-icon-circle">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="4" y="4" width="16" height="16" rx="2" />
+                  <rect x="9" y="9" width="6" height="6" />
+                  <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3" />
+                </svg>
+              </div>
+              <h3>AI &amp; Automasi Alur</h3>
+              <p>Integrasi model bahasa, pencarian semantik (RAG), dan alur kerja otomatis dengan Python &amp; FastAPI.</p>
+              <div class="cap-footer">
+                <a href="#projects" class="btn-chip-lime">
+                  <span>Eksplorasi</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10" /></svg>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Clean Tech Stack Strip -->
+          <div class="tech-stack-panel bento-card reveal">
+            <div class="tech-stack-label">Teknologi yang Dikuasai</div>
+            <div class="tech-chip-grid">
+              <span class="tech-chip"><span class="dot-c c-blue"></span>TypeScript</span>
+              <span class="tech-chip"><span class="dot-c c-cyan"></span>React &amp; Next.js</span>
+              <span class="tech-chip"><span class="dot-c c-emerald"></span>Node.js</span>
+              <span class="tech-chip"><span class="dot-c c-amber"></span>Python &amp; FastAPI</span>
+              <span class="tech-chip"><span class="dot-c c-indigo"></span>PostgreSQL</span>
+              <span class="tech-chip"><span class="dot-c c-coral"></span>Redis &amp; Docker</span>
+              <span class="tech-chip"><span class="dot-c c-lime"></span>Figma &amp; Design Tokens</span>
+              <span class="tech-chip"><span class="dot-c c-dark"></span>Google Cloud</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- EXPERIENCE & EDUCATION HISTORY SECTION -->
+      <section id="history" class="section">
+        <div class="container">
+          <div class="section-top-flex reveal">
+            <div>
+              <span class="pill-tag" data-i18n="history_tag">Riwayat Lengkap</span>
+              <h2 class="section-heading-lg" data-i18n="history_title">Pengalaman, Pendidikan &amp; Sertifikasi</h2>
+            </div>
+
+            <!-- Interactive History Filter Tabs -->
+            <div class="segmented-tabs" role="tablist" aria-label="Filter Riwayat">
+              <button type="button" class="seg-tab active" data-history-tab="all" role="tab" aria-selected="true">Semua</button>
+              <button type="button" class="seg-tab" data-history-tab="experience" role="tab" aria-selected="false">Pengalaman</button>
+              <button type="button" class="seg-tab" data-history-tab="education" role="tab" aria-selected="false">Pendidikan &amp; Sertifikat</button>
+            </div>
+          </div>
+
+          <div class="history-layout">
+            <!-- Experience Column -->
+            <div class="history-group" data-history-group="experience">
+              <div class="group-title-bar reveal">
+                <span class="group-icon icon-bg-lime">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="2" y="7" width="20" height="14" rx="2" ry="2" />
+                    <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+                  </svg>
+                </span>
+                <h3>Pengalaman Kerja</h3>
+              </div>
+
+              <div class="editorial-timeline">
+                <article class="bento-card timeline-entry reveal">
+                  <div class="entry-head">
+                    <span class="entry-num">01</span>
+                    <div class="entry-meta">
+                      <span class="entry-period badge-lime">2024 — Sekarang</span>
+                      <span class="entry-mode">Full-Time &bull; Jakarta</span>
+                    </div>
+                  </div>
+                  <h4>Senior Full-Stack &amp; Product Engineer</h4>
+                  <p class="entry-org">Nusantara Digital Lab</p>
+                  <p class="entry-summary">Memimpin pengembangan platform analitik web dan integrasi otomasi berbasis AI untuk 120.000+ pengguna aktif bulanan.</p>
+                  <ul class="entry-points">
+                    <li>Meningkatkan skor Core Web Vitals dan kecepatan muat hingga 52%.</li>
+                    <li>Merancang arsitektur API terpadu dan membimbing 6 engineer junior.</li>
+                  </ul>
+                  <div class="entry-tags">
+                    <span>Next.js</span><span>TypeScript</span><span>Python</span><span>PostgreSQL</span>
+                  </div>
+                </article>
+
+                <article class="bento-card timeline-entry reveal">
+                  <div class="entry-head">
+                    <span class="entry-num">02</span>
+                    <div class="entry-meta">
+                      <span class="entry-period badge-blue">2022 — 2024</span>
+                      <span class="entry-mode">Full-Time &bull; Remote</span>
+                    </div>
+                  </div>
+                  <h4>Frontend &amp; Creative UI Engineer</h4>
+                  <p class="entry-org">Aether Creative Studio</p>
+                  <p class="entry-summary">Mengembangkan situs interaktif, landing page SaaS, serta pustaka komponen UI untuk klien regional Asia Tenggara.</p>
+                  <ul class="entry-points">
+                    <li>Membangun 40+ komponen antarmuka reusable dengan animasi terstandar.</li>
+                    <li>Mempercepat siklus rilis fitur sebesar 35% lewat otomatisasi CI/CD.</li>
+                  </ul>
+                  <div class="entry-tags">
+                    <span>React</span><span>GSAP</span><span>Tailwind</span><span>Figma</span>
+                  </div>
+                </article>
+
+                <article class="bento-card timeline-entry reveal">
+                  <div class="entry-head">
+                    <span class="entry-num">03</span>
+                    <div class="entry-meta">
+                      <span class="entry-period badge-coral">2020 — 2022</span>
+                      <span class="entry-mode">Full-Time &bull; Bandung</span>
+                    </div>
+                  </div>
+                  <h4>Software Developer</h4>
+                  <p class="entry-org">Karya Cloud Indonesia</p>
+                  <p class="entry-summary">Mengembangkan aplikasi manajemen inventaris, portal pelanggan, dan REST API untuk sektor ritel dan logistik.</p>
+                  <ul class="entry-points">
+                    <li>Membangun 15+ endpoint API dengan dokumentasi OpenAPI &amp; autentikasi JWT.</li>
+                    <li>Mengoptimalkan query PostgreSQL sehingga latensi turun 40%.</li>
+                  </ul>
+                  <div class="entry-tags">
+                    <span>Node.js</span><span>Vue.js</span><span>PostgreSQL</span><span>Docker</span>
+                  </div>
+                </article>
+
+                <article class="bento-card timeline-entry reveal">
+                  <div class="entry-head">
+                    <span class="entry-num">04</span>
+                    <div class="entry-meta">
+                      <span class="entry-period badge-stone">2019 — 2020</span>
+                      <span class="entry-mode">Freelance &amp; Magang</span>
+                    </div>
+                  </div>
+                  <h4>Web Designer &amp; Frontend Intern</h4>
+                  <p class="entry-org">Studio Pixel &amp; Proyek Independen</p>
+                  <p class="entry-summary">Merancang dan mengimplementasikan situs profil perusahaan serta portofolio kreator untuk 12+ klien awal.</p>
+                  <div class="entry-tags">
+                    <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Figma</span>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <!-- Education & Certifications Column -->
+            <div class="history-group" data-history-group="education">
+              <div class="group-title-bar reveal">
+                <span class="group-icon icon-bg-blue">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                    <path d="M6 12v5c3 3 9 3 12 0v-5" />
+                  </svg>
+                </span>
+                <h3>Riwayat Pendidikan</h3>
+              </div>
+
+              <div class="edu-stack">
+                <article class="bento-card edu-entry accent-top-lime reveal">
+                  <div class="entry-meta">
+                    <span class="entry-period badge-lime">2016 — 2020</span>
+                    <span class="entry-mode">Cum Laude &bull; IPK 3.84</span>
+                  </div>
+                  <h4>S1 Teknik Informatika</h4>
+                  <p class="entry-org">Institut Teknologi Bandung (ITB)</p>
+                  <p class="entry-summary">
+                    Tugas akhir mengenai optimasi antarmuka web adaptif. Aktif sebagai Ketua Divisi Web HMIF, Asisten Lab Basis Data, dan Finalis GEMASTIK.
+                  </p>
+                </article>
+
+                <article class="bento-card edu-entry accent-top-blue reveal">
+                  <div class="entry-meta">
+                    <span class="entry-period badge-blue">2013 — 2016</span>
+                    <span class="entry-mode">Jurusan IPA</span>
+                  </div>
+                  <h4>SMA Negeri 3 Jakarta</h4>
+                  <p class="entry-org">Program Akselerasi / Unggulan</p>
+                  <p class="entry-summary">
+                    Aktif di klub Komputer &amp; Desain Grafis. Meraih Medali Perak Olimpiade Sains Komputer tingkat Provinsi.
+                  </p>
+                </article>
+              </div>
+
+              <div class="group-title-bar cert-heading-spacer reveal">
+                <span class="group-icon icon-bg-coral">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="8" r="7" />
+                    <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88" />
+                  </svg>
+                </span>
+                <h3>Sertifikasi &amp; Penghargaan</h3>
+              </div>
+
+              <div class="cert-grid">
+                <div class="bento-card cert-item reveal">
+                  <div class="cert-icon-box">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z" /></svg>
+                  </div>
+                  <div>
+                    <span class="cert-issuer">Google Cloud &bull; 2024</span>
+                    <h4>Professional Cloud Architect</h4>
+                  </div>
+                </div>
+
+                <div class="bento-card cert-item reveal">
+                  <div class="cert-icon-box">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2" /><path d="M9 9h6v6H9z" /></svg>
+                  </div>
+                  <div>
+                    <span class="cert-issuer">DeepLearning.AI &bull; 2024</span>
+                    <h4>Generative AI &amp; LLM Engineering</h4>
+                  </div>
+                </div>
+
+                <div class="bento-card cert-item reveal">
+                  <div class="cert-icon-box">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                  </div>
+                  <div>
+                    <span class="cert-issuer">CSS Design Awards &bull; 2023</span>
+                    <h4>Special Kudos — Interactive UI</h4>
+                  </div>
+                </div>
+
+                <div class="bento-card cert-item reveal">
+                  <div class="cert-icon-box">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><polyline points="16 18 22 12 16 6" /><polyline points="8 6 2 12 8 18" /></svg>
+                  </div>
+                  <div>
+                    <span class="cert-issuer">Meta / Coursera &bull; 2022</span>
+                    <h4>Meta Front-End Developer</h4>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS BENTO SHOWCASE -->
+      <section id="projects" class="section">
+        <div class="container">
+          <div class="section-top-flex reveal">
+            <div>
+              <span class="pill-tag" data-i18n="projects_tag">Karya Pilihan</span>
+              <h2 class="section-heading-lg" data-i18n="projects_title">Proyek &amp; Studi Kasus</h2>
+            </div>
+
+            <div class="segmented-tabs" role="tablist" aria-label="Filter Proyek">
+              <button type="button" class="seg-tab active" data-project-filter="all">Semua</button>
+              <button type="button" class="seg-tab" data-project-filter="web">Web App</button>
+              <button type="button" class="seg-tab" data-project-filter="ai">AI &amp; Data</button>
+              <button type="button" class="seg-tab" data-project-filter="design">Design System</button>
+            </div>
+          </div>
+
+          <div class="projects-grid">
+            <!-- Project 1 -->
+            <article class="bento-card project-card reveal" data-category="ai" data-project="kala">
+              <div class="project-preview preview-lime">
+                <span class="preview-tag">AI &amp; Analitik</span>
+                <svg class="preview-svg" viewBox="0 0 220 120" fill="none" aria-hidden="true">
+                  <rect x="16" y="16" width="188" height="88" rx="14" fill="#141514" />
+                  <circle cx="34" cy="34" r="5" fill="#D6F549" />
+                  <rect x="46" y="30" width="64" height="8" rx="4" fill="#333633" />
+                  <path d="M32 82 L68 58 L98 68 L136 42 L184 52" stroke="#D6F549" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+                  <circle cx="136" cy="42" r="5" fill="#FFFFFF" />
+                </svg>
+              </div>
+              <div class="project-body">
+                <h3>Kala Workspace</h3>
+                <p>Platform sintesis riset dan dokumen tim dengan pencarian semantik serta grafik relasi data real-time.</p>
+                <div class="entry-tags">
+                  <span>Next.js</span><span>Python</span><span>WebSockets</span>
+                </div>
+                <button type="button" class="btn-chip-lime project-open-btn">
+                  <span>Lihat Studi Kasus</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10" /></svg>
+                </button>
+              </div>
+            </article>
+
+            <!-- Project 2 -->
+            <article class="bento-card project-card reveal delay-1" data-category="web" data-project="sakupay">
+              <div class="project-preview preview-blue">
+                <span class="preview-tag">Fintech Web</span>
+                <svg class="preview-svg" viewBox="0 0 220 120" fill="none" aria-hidden="true">
+                  <rect x="20" y="18" width="180" height="84" rx="14" fill="#FFFFFF" />
+                  <rect x="34" y="32" width="52" height="10" rx="5" fill="#141514" />
+                  <rect x="34" y="52" width="104" height="16" rx="6" fill="#3B82F6" opacity="0.2" />
+                  <rect x="34" y="76" width="32" height="14" rx="4" fill="#D6F549" />
+                  <rect x="74" y="76" width="32" height="14" rx="4" fill="#141514" />
+                  <rect x="114" y="76" width="32" height="14" rx="4" fill="#E5E7EB" />
+                </svg>
+              </div>
+              <div class="project-body">
+                <h3>SakuPay Ledger</h3>
+                <p>Dashboard keuangan bisnis multi-mata uang dengan visualisasi arus kas dan deteksi anomali transaksi.</p>
+                <div class="entry-tags">
+                  <span>React</span><span>TypeScript</span><span>PostgreSQL</span>
+                </div>
+                <button type="button" class="btn-chip-lime project-open-btn">
+                  <span>Lihat Studi Kasus</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10" /></svg>
+                </button>
+              </div>
+            </article>
+
+            <!-- Project 3 -->
+            <article class="bento-card project-card reveal delay-2" data-category="design" data-project="loka">
+              <div class="project-preview preview-coral">
+                <span class="preview-tag">Design System</span>
+                <svg class="preview-svg" viewBox="0 0 220 120" fill="none" aria-hidden="true">
+                  <rect x="24" y="20" width="76" height="80" rx="12" fill="#141514" />
+                  <circle cx="62" cy="48" r="14" fill="#FF6B4A" />
+                  <rect x="38" y="72" width="48" height="8" rx="4" fill="#FFFFFF" />
+                  <rect x="114" y="20" width="82" height="36" rx="10" fill="#FFFFFF" />
+                  <rect x="114" y="64" width="82" height="36" rx="10" fill="#D6F549" />
+                </svg>
+              </div>
+              <div class="project-body">
+                <h3>Loka UI Kit</h3>
+                <p>Sistem desain lintas produk dengan 60+ komponen aksesibel, token tema otomatis, dan dokumentasi interaktif.</p>
+                <div class="entry-tags">
+                  <span>Design Tokens</span><span>Storybook</span><span>Figma</span>
+                </div>
+                <button type="button" class="btn-chip-lime project-open-btn">
+                  <span>Lihat Studi Kasus</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10" /></svg>
+                </button>
+              </div>
+            </article>
+
+            <!-- Project 4 -->
+            <article class="bento-card project-card reveal" data-category="web" data-project="kirimcepat">
+              <div class="project-preview preview-mint">
+                <span class="preview-tag">Logistik &amp; Ops</span>
+                <svg class="preview-svg" viewBox="0 0 220 120" fill="none" aria-hidden="true">
+                  <rect x="18" y="18" width="184" height="84" rx="14" fill="#141514" />
+                  <circle cx="52" cy="60" r="10" fill="#34D399" />
+                  <path d="M62 60 H158" stroke="#34D399" stroke-width="3" stroke-dasharray="6 6" />
+                  <circle cx="168" cy="60" r="10" fill="#D6F549" />
+                </svg>
+              </div>
+              <div class="project-body">
+                <h3>KirimCepat Ops</h3>
+                <p>Portal pelacakan armada dan manajemen gudang real-time untuk jaringan distribusi 14 kota di Indonesia.</p>
+                <div class="entry-tags">
+                  <span>Vue / Nuxt</span><span>Node.js</span><span>Redis</span>
+                </div>
+                <button type="button" class="btn-chip-lime project-open-btn">
+                  <span>Lihat Studi Kasus</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10" /></svg>
+                </button>
+              </div>
+            </article>
+
+            <!-- Project 5 -->
+            <article class="bento-card project-card reveal delay-1" data-category="ai" data-project="suaranote">
+              <div class="project-preview preview-dark">
+                <span class="preview-tag tag-on-dark">Audio &amp; AI</span>
+                <svg class="preview-svg" viewBox="0 0 220 120" fill="none" aria-hidden="true">
+                  <rect x="52" y="42" width="10" height="36" rx="5" fill="#D6F549" />
+                  <rect x="72" y="28" width="10" height="64" rx="5" fill="#FFFFFF" />
+                  <rect x="92" y="18" width="10" height="84" rx="5" fill="#D6F549" />
+                  <rect x="112" y="34" width="10" height="52" rx="5" fill="#38BDF8" />
+                  <rect x="132" y="24" width="10" height="72" rx="5" fill="#D6F549" />
+                  <rect x="152" y="44" width="10" height="32" rx="5" fill="#FFFFFF" />
+                </svg>
+              </div>
+              <div class="project-body">
+                <h3>SuaraNote Transcriber</h3>
+                <p>Aplikasi notulen rapat dwibahasa (ID/EN) otomatis yang merangkum keputusan serta daftar tindak lanjut tim.</p>
+                <div class="entry-tags">
+                  <span>FastAPI</span><span>ASR Pipeline</span><span>React</span>
+                </div>
+                <button type="button" class="btn-chip-lime project-open-btn">
+                  <span>Lihat Studi Kasus</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10" /></svg>
+                </button>
+              </div>
+            </article>
+
+            <!-- Project 6 -->
+            <article class="bento-card project-card reveal delay-2" data-category="design" data-project="kanvas">
+              <div class="project-preview preview-violet">
+                <span class="preview-tag">Interactive Web</span>
+                <svg class="preview-svg" viewBox="0 0 220 120" fill="none" aria-hidden="true">
+                  <circle cx="84" cy="60" r="34" fill="#FFFFFF" opacity="0.9" />
+                  <circle cx="132" cy="60" r="34" fill="#D6F549" opacity="0.9" />
+                  <rect x="92" y="44" width="32" height="32" rx="8" fill="#141514" />
+                </svg>
+              </div>
+              <div class="project-body">
+                <h3>Kanvas Editorial Builder</h3>
+                <p>Alat penyusun halaman portofolio dan presentasi interaktif berbasis grid modular langsung di browser.</p>
+                <div class="entry-tags">
+                  <span>Canvas API</span><span>TypeScript</span><span>CSS Grid</span>
+                </div>
+                <button type="button" class="btn-chip-lime project-open-btn">
+                  <span>Lihat Studi Kasus</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10" /></svg>
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ ACCORDION SECTION (Matching Reference Numbered Accordion) -->
+      <section id="faq" class="section">
+        <div class="container">
+          <div class="centered-intro reveal">
+            <span class="pill-tag" data-i18n="faq_tag">Pertanyaan Umum</span>
+            <h2 class="section-heading-lg" data-i18n="faq_title">Hal yang sering ditanyakan</h2>
+            <p class="mono-subtitle" data-i18n="faq_sub">
+              Informasi ringkas mengenai ketersediaan, alur kerja, dan layanan yang saya tawarkan.
+            </p>
+          </div>
+
+          <div class="faq-list bento-card reveal">
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span class="faq-num">01</span>
+                <span class="faq-question">Layanan atau proyek seperti apa yang biasa Anda tangani?</span>
+                <span class="faq-toggle-box" aria-hidden="true">
+                  <svg class="icon-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14" /></svg>
+                  <svg class="icon-minus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14" /></svg>
+                </span>
+              </button>
+              <div class="faq-panel">
+                <p>Saya menangani pengembangan aplikasi web penuh (Frontend &amp; Backend), perancangan Design System, dashboard analitik, situs profil/produk interaktif, serta integrasi alur AI pada aplikasi bisnis.</p>
+              </div>
+            </div>
+
+            <div class="faq-item open">
+              <button type="button" class="faq-trigger" aria-expanded="true">
+                <span class="faq-num">02</span>
+                <span class="faq-question">Apakah Anda terbuka untuk kontrak full-time maupun proyek freelance?</span>
+                <span class="faq-toggle-box" aria-hidden="true">
+                  <svg class="icon-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14" /></svg>
+                  <svg class="icon-minus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14" /></svg>
+                </span>
+              </button>
+              <div class="faq-panel">
+                <p>Ya. Saya terbuka untuk kolaborasi proyek berbasis kontrak, konsultasi arsitektur UI/Frontend, maupun peluang peran Senior Product/Full-Stack Engineer secara remote maupun hybrid di Jakarta.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span class="faq-num">03</span>
+                <span class="faq-question">Berapa lama estimasi pengerjaan satu situs atau aplikasi web?</span>
+                <span class="faq-toggle-box" aria-hidden="true">
+                  <svg class="icon-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14" /></svg>
+                  <svg class="icon-minus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14" /></svg>
+                </span>
+              </button>
+              <div class="faq-panel">
+                <p>Situs profil/landing page interaktif umumnya selesai dalam 1–2 minggu. Untuk aplikasi web penuh atau dashboard kustom dengan integrasi API, estimasi berkisar antara 4–8 minggu tergantung ruang lingkup fitur.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span class="faq-num">04</span>
+                <span class="faq-question">Bagaimana proses komunikasi dan serah terima kode proyek?</span>
+                <span class="faq-toggle-box" aria-hidden="true">
+                  <svg class="icon-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14" /></svg>
+                  <svg class="icon-minus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14" /></svg>
+                </span>
+              </button>
+              <div class="faq-panel">
+                <p>Pembaruan progres dibagikan secara berkala melalui pratinjau staging link setiap minggu. Di akhir proyek, seluruh kode sumber bersih diserahkan lewat repositori Git lengkap dengan dokumentasi instalasi.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT SECTION -->
+      <section id="contact" class="section">
+        <div class="container">
+          <div class="contact-bento">
+            <div class="bento-card contact-info-card reveal">
+              <span class="pill-tag" data-i18n="contact_tag">Kontak</span>
+              <h2 class="section-heading-lg" data-i18n="contact_title">Mari diskusikan ide atau proyek Anda</h2>
+              <p class="contact-copy" data-i18n="contact_desc">
+                Kirim detail singkat mengenai kebutuhan produk, jadwal, atau peluang kerja sama. Pesan akan dibalas dalam 24 jam.
+              </p>
+
+              <div class="contact-detail-list">
+                <div class="contact-detail-row">
+                  <span class="detail-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" /><polyline points="22,6 12,13 2,6" /></svg>
+                  </span>
+                  <div class="detail-text">
+                    <small>Email Langsung</small>
+                    <strong>halo@fairuzzumar.dev</strong>
+                  </div>
+                  <button type="button" class="copy-btn" id="copyEmailBtn" title="Salin Email">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2" /><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" /></svg>
+                    <span id="copyEmailLabel">Salin</span>
+                  </button>
+                </div>
+
+                <div class="contact-detail-row">
+                  <span class="detail-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" /><circle cx="12" cy="10" r="3" /></svg>
+                  </span>
+                  <div class="detail-text">
+                    <small>Lokasi</small>
+                    <strong>Jakarta, Indonesia (Remote Ready)</strong>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <form class="bento-card contact-form-card reveal delay-1" id="contactForm">
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="senderName" data-i18n="form_name">Nama Lengkap</label>
+                  <input type="text" id="senderName" name="name" placeholder="Nama Anda" required />
+                </div>
+                <div class="form-group">
+                  <label for="senderEmail" data-i18n="form_email">Email</label>
+                  <input type="email" id="senderEmail" name="email" placeholder="nama@perusahaan.com" required />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="senderSubject" data-i18n="form_subject">Topik</label>
+                <select id="senderSubject" name="subject">
+                  <option value="project">Kolaborasi Proyek Web / Produk</option>
+                  <option value="hiring">Peluang Kerja Full-Time / Kontrak</option>
+                  <option value="consult">Konsultasi UI / Arsitektur</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="senderMessage" data-i18n="form_message">Pesan</label>
+                <textarea id="senderMessage" name="message" rows="4" placeholder="Ceritakan kebutuhan atau pertanyaan Anda..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-dark btn-full">
+                <span data-i18n="form_submit">Kirim Pesan</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13" /><polygon points="22 2 15 22 11 13 2 9 22 2" /></svg>
+              </button>
+
+              <div class="form-feedback" id="formFeedback" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div class="footer-left">
+          <span class="brand-mark small" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 7h14M5 12h9M5 17h14" /></svg>
+          </span>
+          <span>&copy; <span id="currentYear">2026</span> Fairuz Zumar. Seluruh hak cipta dilindungi.</span>
+        </div>
+        <div class="footer-links">
+          <a href="#hero">Atas</a>
+          <a href="#history">Riwayat</a>
+          <a href="#projects">Proyek</a>
+          <a href="#contact">Kontak</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- PROJECT CASE STUDY MODAL -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-card bento-card">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Tutup">&times;</button>
+      <div class="modal-banner" id="modalBanner">
+        <span class="preview-tag" id="modalCategory">Kategori</span>
+      </div>
+      <div class="modal-content">
+        <h3 id="modalTitle">Judul Proyek</h3>
+        <p id="modalDesc" class="modal-desc"></p>
+        <div class="modal-two-col">
+          <div class="modal-box">
+            <strong>Tantangan Teknis</strong>
+            <p id="modalChallenge"></p>
+          </div>
+          <div class="modal-box">
+            <strong>Hasil &amp; Dampak</strong>
+            <p id="modalImpact"></p>
+          </div>
+        </div>
+        <div class="entry-tags" id="modalTech"></div>
+        <div class="modal-actions">
+          <a href="#contact" class="btn btn-lime" id="modalContactBtn">Diskusikan Proyek Serupa</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CV SUMMARY MODAL -->
+  <div class="modal-backdrop" id="cvModal" role="dialog" aria-modal="true" aria-labelledby="cvModalTitle" hidden>
+    <div class="modal-card bento-card">
+      <button type="button" class="modal-close" id="cvModalClose" aria-label="Tutup">&times;</button>
+      <div class="modal-content">
+        <span class="pill-tag">Curriculum Vitae</span>
+        <h3 id="cvModalTitle" style="margin-top: 10px;">Fairuz Zumar — Ringkasan CV</h3>
+        <p class="modal-desc">Product Engineer &amp; UI Developer dengan pengalaman lebih dari 5 tahun membangun antarmuka web modern dan layanan backend skalabel.</p>
+        <div class="modal-two-col">
+          <div class="modal-box">
+            <strong>Pendidikan</strong>
+            <p>S1 Teknik Informatika — ITB (Cum Laude, IPK 3.84)</p>
+          </div>
+          <div class="modal-box">
+            <strong>Peran Terkini</strong>
+            <p>Senior Full-Stack &amp; Product Engineer di Nusantara Digital Lab</p>
+          </div>
+          <div class="modal-box">
+            <strong>Keahlian Utama</strong>
+            <p>TypeScript, React, Next.js, Node.js, Python, PostgreSQL, Figma</p>
+          </div>
+          <div class="modal-box">
+            <strong>Bahasa</strong>
+            <p>Bahasa Indonesia (Aktif), English (Profesional)</p>
+          </div>
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-dark" onclick="window.print()">Cetak / Simpan PDF</button>
+          <button type="button" class="btn btn-outline" id="cvCloseSecondary">Tutup</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
