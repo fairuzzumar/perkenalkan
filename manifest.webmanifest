@@ -1,0 +1,40 @@
+{
+ "name": "Igarin · Kas & Tugas Rumah Masisir",
+ "short_name": "Igarin",
+ "description": "Kas, iuran, dan tugas rumah kos/kontrakan Masisir dalam satu app.",
+ "start_url": "/",
+ "scope": "/",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#F7F3EA",
+ "theme_color": "#0F3B2E",
+ "icons": [
+  {
+   "src": "/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "id": "/",
+ "lang": "id",
+ "related_applications": [
+  {
+   "platform": "webapp",
+   "url": "https://www.igarin.app/manifest.webmanifest"
+  }
+ ],
+ "prefer_related_applications": false
+}
